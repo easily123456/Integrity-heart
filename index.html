@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>廉洁编程</title>
+    <link rel="stylesheet" href="./static/css/page_one.css" />
+    <script type='text/javascript' src="./static/js/page_one.js"></script>
+    <link rel="stylesheet" href="static/css/entrance animation.css" />
+    <style>
+    	.car_container img{
+    		height: 450px;
+    		width:300px;
+    	}
+    </style>
+</head>
+
+<body>
+	<div id="main-background">
+        <div id="full-screen-div" class="animate">
+            <img id="icon" src="static/images/logo.png" alt="Icon">
+        </div>
+    </div>
+    
+	<!--<script>  
+	// 在某个事件触发时，比如点击一个按钮  
+		 // 或者其他适当的值  
+	</script>-->
+    <header id='header'>
+        <ul class='nav'>
+            <li class='logo'><img class='logo' src='./static/images/logo.png'></li>
+            <li><a>联系我们</a></li>
+            <li><a>荣誉</a></li>
+            <li><a>功能</a></li>
+            <li><a>主要</a></li>
+        </ul>
+    </header>
+	<style>
+		#a{
+			color: black;
+			border: solid 1px black;
+		}
+	</style>
+	
+<script>
+    	// 获取div元素  
+		var myDiv = document.getElementById('main-background');  
+		  
+		// 设置7秒后的回调函数来隐藏div  
+		setTimeout(function() {  
+		  // myDiv.style.display = 'none';  
+		  myDiv.style.opacity=0;
+		  document.getElementById('header').style.display = 'block';
+		}, 2000); // 7000毫秒 = 7秒
+		
+    </script>
+    <div class='background' id='background'>
+        <h1 class='love' id="love">清廉之约</h1>
+        <h2 class='you' id="you">廉洁清政，国泰民安</h2>
+        <a class='down-arrow'></a>
+    </div>
+
+    <div class='content'>
+
+
+
+        <div class='description' id='description'>
+            <h2>什么是廉洁？</h2>
+            <p>廉洁，是一种高尚的道德品质和行为准则。它代表着个体或组织在行使权力、履行职责时，能够坚守诚实、正直的原则，不受金钱、权力的诱惑，不贪污、不腐败。廉洁不仅是一种个人的修养和追求，更是社会文明进步的标志。</p>
+            <p>在现代社会，廉洁尤为重要。它关乎着政府公信力、企业声誉以及个人品行的评价。廉洁的人能够赢得他人的尊重和信任，廉洁的政府能够为社会营造风清气正的环境，廉洁的企业能够树立诚信经营的形象。</p>
+            <p>因此，我们每个人都应该积极倡导和践行廉洁，从自身做起，从小事做起，用实际行动维护社会的公平正义和和谐稳定。</p>
+			<a id="a">了解更多</a>
+        </div>
+
+        <div class='lzload'>
+            <h2>你可能喜欢</h2>
+            <div class='lzimg_container'>
+                <div class='img_box'> <a href="./static/HTML/law.html" target="_self"> <img class='lzimg' src='./static/images/like1.jpg' data-src='./static/images/like1.jpg' /> </a> </div>
+                <div class='img_box'> <a href="./static/HTML/history.html" target="_self"> <img class='lzimg' src='./static/images/like2.jpg' data-src='./static/images/like2.jpg' /> </a> 
+                </div>
+                <div class='img_box'> <a href="./static/HTML/practice.html" target="_self"> <img class='lzimg' src='./static/images/like3.jpg' data-src='./static/images/like3.jpg' /> </a>
+                </div>
+            </div>
+        </div>
+
+        <div class='slideup'>
+            <h2>廉洁清政活动背景</h2>
+            <p class='intro'>随着社会的不断发展和进步，廉洁清政已成为现代社会治理的重要组成部分。在当前全球化、信息化的时代背景下，廉洁清政活动显得尤为重要。</p>
+            <p class='intro'>首先，经济发展迅速，廉洁风险相应增加。随着经济的飞速发展，利益诱惑也在逐渐增加，腐败问题逐渐显现。如果不加强廉洁清政活动，这些问题将会逐渐扩大和加剧，对社会稳定和经济发展造成严重的影响。</p>
+            <p class='intro'>其次，社会道德风气需要得到进一步改善。在信息传播的快速发展的背景下，社会价值观念也在发生着巨大的变化。一些不良的价值观念正在逐渐蔓延，导致一些社会矛盾和冲突的加剧。因此，廉洁清政活动的举办，成为了维护社会道德风气的重要方式。</p>
+            <p class='intro'>最后，国家和社会对廉洁清政活动的需求也在逐渐提高。随着公民素质的提高和社会文明程度的提升，人们对廉洁清政的认识和重视程度也在不断加强。廉洁清政活动不仅能够帮助政府树立正直、公正、廉洁的形象，还能够营造公正、安全、稳定的社会氛围，促进社会进步和发展。</p>
+        </div>
+
+        <div class='carousel'>
+            <h2>探索更多...</h2>
+            <span class="arrow-pre" id="arrow_pre"></span>
+            <span class="arrow-next" id="arrow_next"></span>
+            <div class='car_container'>
+                <div class="car_pre car_img_box">
+                    <img src="./static/images/书法1.jpg" />
+                    <img src="./static/images/书法2.jpg" />
+                    <img src="./static/images/书法3.jpg" />
+                </div>
+                <div class="car_cur car_img_box">
+                    <img src="./static/images/贪污1.jpg" />
+                    <img src="./static/images/贪污2.jpg" />
+                    <img src="./static/images/贪污3.jpg" />
+                </div>
+                <div class="car_next car_img_box">
+                    <img src="./static/images/廉洁校园1.jpg" />
+                    <img src="./static/images/廉洁校园2.jpg" />
+                    <img src="./static/images/廉洁校园3.jpg" />
+                </div>
+
+            </div>
+            <div class="indicators">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+		<div id="footercenter">
+			<ul>
+			    <li>
+			        <h4>认识我们</h4>
+			    </li>
+			    <li><span>Introduction</span></li>
+			    <li><span>廉洁故事</span></li>
+			    <li><span>廉洁宣传</span></li>
+			    <li><span>重大新闻</span></li>
+			</ul>
+			<ul>
+			    <li>
+			        <h4>发现更多</h4>
+			    </li>
+			    <li><span>廉洁的发展史</span></li>
+			    <li><span>廉洁的影响力</span></li>
+			    <li><span>其他内容</span></li>
+			</ul>
+			<ul>
+			    <li>
+			        <h4>让我们帮助您</h4>
+			    </li>
+			    <li><span>关于本网页</span></li>
+			    <li><span>客服</span></li>
+			    <li><span>隐私政策</span></li>
+			</ul>
+		</div>
+    </footer>
+
+</body>
+
+</html>

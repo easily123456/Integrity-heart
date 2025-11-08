@@ -1,0 +1,47 @@
+
+#main-background {
+    width: 100vw;  
+    height: 100vh; 
+    left: 0;
+    top: 0;
+    position: absolute;
+    background-color: white;
+	opacity: 1;
+	transition: opacity 2s ease-out;
+}
+
+#full-screen-div {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);  
+}
+
+#icon {
+    height: 64px;
+    width: 64px; /* 调整图标初始大小 */
+    transition: transform 5s ease-in-out; /* 过渡效果，持续2秒 */
+}
+
+/* 定义动画 */
+@keyframes zoomOutAndBack {  
+    0% {  
+        transform: scale(1);  
+        opacity: 1; /* 初始状态，完全可见 */  
+    }  
+    50% {  
+        transform: scale(2);  
+        opacity: 1; /* 放大到2倍时，仍然可见 */  
+    }  
+	100% {
+	    transform: scale(0);  
+	    opacity: 0; /* 缩小时，隐藏元素 */  
+	}  
+}  
+  
+/* 应用动画到某个元素 */  
+.animate {  
+    /* 其他样式 */  
+    animation-name: zoomOutAndBack;  
+    animation-duration: 2s; /* 动画持续时间，例如2秒 */  
+    animation-fill-mode: forwards; /* 保持动画结束时的状态（隐藏） */  

@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<link rel="stylesheet" type="text/css" href="../css/swiper-bundle.min.css"/>
+		<script type="text/javascript">
+			window.onscroll = function() {  
+			  scrollFunction();  
+			}; 
+			function scrollFunction() {  
+			  if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {  
+			    document.getElementById("back-to-top").style.display = "block";  
+			  } else {  
+			    document.getElementById("back-to-top").style.display = "none";  
+			  }  
+			}  
+			document.getElementById("back-to-top").addEventListener("click", function(e) {  
+			  e.preventDefault();  
+			  document.body.scrollTop = 0;
+			  document.documentElement.scrollTop = 0;
+			});
+		</script>
+		<style type="text/css">
+			body{
+				background:url(../images/bg_2.png) no-repeat;
+				background-size: 100%;
+				background-attachment: fixed;
+			}
+				#back-to-top {  
+					display: inline-block;  
+					background-color: #555;  
+					color: white;  
+					text-align: center;  
+					border-radius: 4px;  
+					position: fixed;
+					bottom: 100px;
+					left: 10%;
+					z-index: 1500;
+					padding: 10px 15px;  
+					cursor: pointer;  
+					display: none;
+					transition: opacity 0.3s;  
+				}    
+				#back-to-top:hover {  
+					background-color: #333;  
+				}
+			</style>
+		<style>
+			#all{
+				width: 1200px;
+				margin: 0 auto;
+			}
+		</style>
+		
+		
+		<style type="text/css">
+			#tgabt{
+				padding-top: 10px;
+				height: 100px;
+				width: 1200px;
+				margin: 0 auto;
+			}
+			#tgabtzi{
+				height: 100px;
+				width: 1000px;
+				margin: 0 auto;
+				float: left;
+				justify-content: center;
+        		align-items: center;
+        		display: flex;
+        		font-size: 30px;
+			}
+			#tgazi2{
+				font-size: 20px;
+			}
+			.textcolor {  
+		        position: relative;  
+		        display: inline-block;  
+		        font-size: 2em;  
+		        color: transparent;
+		        text-shadow: 2px 2px 0 rgba(20, 20, 100, 0.2);
+		    }  
+		  
+		    .textcolor::before {  
+		        content: attr(data-text);
+		        position: absolute;  
+		        top: 0;  
+		        left: 0;  
+		        width: 100%;  
+		        height: 100%;  
+		        /* background-image: radial-gradient(circle,#32d6ea,#2247e4,#ed61ca); */
+		        -webkit-background-clip: text;
+		        background-clip: text;  
+		        color: black;
+		    }  
+			#tgabttu1{
+				height: 100px;
+				width: 100px;
+				float: left;
+			}
+			#tgabttu2{
+				height: 100px;
+				width: 100px;
+				float: right;
+			}
+			#tgabttu1 img,#tgabttu2 img{
+				height: 50px;
+				width: 50px;
+				border-radius: 10px;
+			}
+			#tga{
+				width: 1180px;
+				height: 500px;
+				margin: 0 auto;
+				/* border: 10px white solid; */
+				
+			}
+			#tgazi,#tgatu{
+				float: right;
+			}
+			#tgazi{
+				width: 270px;
+				height: 480px;
+				position: absolute;
+				border: 10px black solid;
+				border-radius: 50px 0px 0px 50px;
+			}
+			#tgatu{
+				width: 890px;
+				height: 500px;
+			}
+			.swiper {
+			    width: 100%;
+			    height: 500px;
+			    position: relative;
+			    z-index: 0;
+			}
+			.swiper-slide img{
+				height: 500px;
+				width: 100%;
+			}
+			#tgazi1{
+				margin-top: auto;
+				width: 100%;
+				height:43px;
+				justify-content: center;
+        		align-items: center;
+        		display: flex;
+        		background-color: aqua;
+			}
+			#box1,#box2,#box3,#box4,#box5,#box6,#box7,#box8,#box9,#box10,#box23{
+				background-color: rgba(0,0,0,50%);
+				display: none;
+				position:absolute;
+    			top: -10px;
+    			padding: 10px;
+    			z-index: 1001;
+    			width: 440px;
+    			left: 280px;
+    			height: 480px;
+    			color: white;
+    			font-size: 18px;
+    			line-height: 35px;
+    			
+			}
+			.button {
+			    display: inline-block;  
+			    padding: 10px 20px;  
+			    font-size: 16px;  
+			    color: white;  
+			    background-color: #5BC0DE; /* 浅蓝色背景 */  
+			    border: none;  
+			    border-radius: 4px; /* 圆角 */  
+			    text-decoration: none; /* 移除下划线 */  
+			    transition: background-color 0.3s ease; /* 平滑过渡效果 */  
+			    cursor: pointer; /* 鼠标悬停时显示小手 */
+				
+			}  
+			  
+			.button:hover {  
+			    background-color: #5BC0DE; /* 鼠标悬停时颜色不变 */
+				box-shadow: #0B0B0B 2px 2px 5px; /* 鼠标悬停时添加阴影 */
+				text-shadow: #3B3B3B 1px 1px 5px; 
+			}
+		</style>
+		<style>
+			#zbbt{
+				width: 1200px;
+				height: 100px;
+				margin: 0 auto;
+			}
+			#zbbtzi{
+				height: 100px;
+				width: 1200px;
+				margin: 0 auto;
+				float: left;
+				justify-content: center;
+        		align-items: center;
+        		display: flex;
+        		font-size: 20px;
+			}
+			#cs{
+				width: 1200px;
+				height: 800px;
+				padding-bottom: 10px;
+				padding-top: 0px;
+			}
+			#cs1{
+				height: 200px;
+				width: 1200px;
+				border: 1px solid #0B0B0B;
+				border-radius: 50px;
+				padding-top: 0px;
+			}
+			#cs11 img,#cs22 img,#cs31 img,#cs42 img{
+				height: 200px;
+				width: 300px;
+				border-radius: 50px;
+			}
+			#cs11:hover img,#cs22:hover img,#cs31:hover img,#cs42:hover img{
+				transform: scale(1.05);
+				transition: all 0.5s linear;
+				box-shadow: 4px 4px 30px darkgray;
+			}
+			#cs11,#cs22,#cs31,#cs42{
+				height: 200px;
+				width: 300px;
+				padding-top: 0px;
+			}
+			#cs12,#cs21,#cs32,#cs41{
+				height: 200px;
+				width: 900px;
+				text-align: center;
+			}
+			#cs11,#cs12,#cs21,#cs22,#cs31,#cs32,#cs41,#cs42{
+				float: left;
+			}
+		</style>
+		<style type="text/css">
+			#xinwen{
+				height: 900px;
+				width: 1200px;
+			}
+			#xwbt{
+				height: 100px;
+				width: 1200px;
+				margin: 0 auto;
+				justify-content: center;
+        		align-items: center;
+        		display: flex;
+        		font-size: 30px;
+			}
+			#xw1,#xw2{
+				height: 400px;
+				width: 1200px;
+				
+				border-radius: 50px;
+			}
+			#xw11,#xw12,#xw21,#xw22{
+				height: 200px;
+				width: 800px;
+				float: left;
+			}
+			#xw13,#xw23{
+				height: 400px;
+				width: 398px;
+				float: right;
+				border-left: 1px solid black;
+				border-right: 1px solid black;
+				background-color: lightcyan;
+			}
+			#xw11,#xw12,#xw13,#xw21,#xw22,#xw23{
+				border-radius: 50px;
+			}
+			#xw13tu,#xw13tu img{
+				width: 399px;
+				height: 200px;
+				border-radius: 50px;
+			}
+			#xw11tu,#xw11tu img,#xw12tu,#xw12tu img{
+				width: 300px;
+				height: 200px;
+				border-radius: 50px;
+			}
+			#xw13tu:hover img,#xw12tu:hover img,#xw11tu:hover img{
+				transform: scale(1.05);
+				transition: all 0.5s linear;
+				box-shadow: 4px 4px 30px darkgray;
+			}
+			#xw13zi{
+				width: 400px;
+				height: 200px;
+				text-align: center;
+				font-size: 15px;
+				
+			}
+			#xw11tu,#xw11zi,#xw12tu,#xw12zi{
+				float: left;
+			}
+			#xw11zi,#xw12zi{
+				width: 500px;
+				height: 200px;
+				font-size: 15px;
+				text-align: center;
+				border-radius: 50px;
+				border-bottom: 1px solid black;
+				border-top: 1px solid black;
+				background-color: lightcyan;
+			}
+		</style>
+		<style>
+			#dibu2{
+				width: 299px;
+				height: 240px;
+				float: left;
+				border-left:1px solid #AAAAAA;
+				background-color: aliceblue;
+			}
+			#dibu1{
+				width: 900px;
+				height: 200px;
+				float: left;
+			}
+			#dibuw{
+				width: 100%;
+				background-color: aliceblue;
+			}
+			#dibu{
+				width: 1200px;
+				height: 240px;
+				background-color: aliceblue;
+				margin: 0 auto;
+			}
+			#dibutu{
+				height: 80px;
+				width: 100px;
+				margin: 0 auto;
+				justify-content: center;
+		        align-items: center;
+		        display: flex;
+			}
+			#dibutu img{
+				width: 60px;
+				height: 40px;
+			}
+			#dibuzi{
+				float: left;
+				width: 300px;
+				height: 240px;
+				display: flex;  
+		        flex-direction: column;  
+		        justify-content: center;
+		        text-align: center;
+			}
+			a{
+				text-decoration: none;
+				
+			}
+			/* 未访问的链接 */  
+			a:link {  
+			    color: black;  
+			}  
+			a:visited {  
+			    color: black;  
+			}  
+			a:hover {  
+			    color: black;  
+			}  
+			a:active {  
+			    color: black;  
+			}
+			.header_text{
+				letter-spacing: 4px;
+				line-height: none;
+				display: grid;  
+			    place-items: center; /* 同时实现水平和垂直居中 */  
+			    height: 450px; 
+			}
+		</style>
+
+	</head>
+	<body>
+		<a href="#" id="back-to-top">返回顶部</a>  
+		<div id="all">
+
+		<div id="tgabt">
+			<div id="tgabttu1">
+				<img src="../images/logo.png"/>
+			</div>
+			<div id="tgabtzi"><h1 class="textcolor" data-text="廉洁实践与案例分享" >廉洁实践与案例分享</h1></div>
+			<div id="tgabttu2">
+				<nav>
+				    <a href="../../index.html" class="button">首页</a> 
+				</nav>  
+			</div>
+		</div>
+	
+		<div id="tga">
+
+			<div id="tgazi">
+				<div class="header_text">
+					
+					<p align="center">政府实践：</p>
+					•	列举政府在推进廉洁建设方面的具体举措和成效，如开展反腐败斗争、加强纪检监察工作等。
+					<!--•	解释这些政策、法规和规定的目的、内容和适用范围。<br />-->
+					<p align="center">企业实践：</p>
+					•	介绍企业在廉洁经营方面的成功案例和做法，如建立廉洁制度、加强内部监督等。<br />
+					•	强调企业廉洁经营对于提升企业形象、增强市场竞争力的重要性。<br />
+					<p align="center">个人实践：</p>
+					•	分享一些廉洁自律、拒绝诱惑、坚守底线的典型个人事迹。<br />
+					•	强调个人在廉洁建设中的责任和作用。<br />
+				</div>
+			</div>
+			<div id="tgatu">
+						<div class="swiper">
+		    <div class="swiper-wrapper">
+		    	<div class="swiper-slide">
+		        	<img src="../images/宣传廉洁.jpg"/>
+		       </div>
+		       <div class="swiper-slide">
+		       </div>
+		       <div class="swiper-slide">
+		       </div>
+			       <div class="swiper-slide">
+			       </div>
+			       <div class="swiper-slide">
+			       </div>
+			       <div class="swiper-slide">
+			       </div>
+			       <div class="swiper-slide">
+			       </div>
+			       <div class="swiper-slide">
+			       </div>
+			       <div class="swiper-slide">
+			       </div>
+			       <div class="swiper-slide">
+			       </div>
+			       <div class="swiper-slide">
+			       </div>
+			    </div>
+			    <!-- 如果需要分页器 -->
+			    <div class="swiper-pagination"></div>
+			    
+			    <!-- 如果需要导航按钮 -->
+			    <div class="swiper-button-prev"></div>
+			    <div class="swiper-button-next"></div>
+			</div>
+		
+		<script src="js/swiper-bundle.min.js" type="text/javascript" charset="utf-8"></script>
+		<script>        
+			var mySwiper = new Swiper ('.swiper', {
+		    direction: 'vertical',
+		    loop: true,
+			autoplay: {
+			    delay: 1750,
+			    stopOnLastSlide: false,
+			    disableOnInteraction: false,
+			},
+		    pagination: {
+		      el: '.swiper-pagination',
+		      bulletActiveClass: 'my-bullet-active',
+		      clickable:true,
+		    },
+		    navigation: {
+		      nextEl: '.swiper-button-next',
+		      prevEl: '.swiper-button-prev',
+		      hideOnClick: true,
+		    },
+			})    
+			 var thumbsSwiper = new Swiper('#thumbs',{
+			  spaceBetween: 10,
+			  slidesPerView: 4,
+			  watchSlidesVisibility: true,
+			})
+		    var gallerySwiper = new Swiper('#gallery',{
+			  spaceBetween: 10,
+			  thumbs: {
+			    swiper: thumbsSwiper,
+			  }
+			})
+		</script>
+		<style type="text/css">
+			.swiper-button-next,.swiper-button-prev{
+  				width: 50px;  
+  				height: 100px;  
+  				border: none;  
+  				background-size: cover;
+  				cursor: pointer;
+  				margin-top: -40px;
+			}  
+			.swiper-pagination-bullet{
+				width: 20px;
+				height: 20px;
+			}
+			.my-bullet-active{
+  				background: green;
+  				opacity: 1;
+			}
+		</style>
+</style>
+			</div>
+		</div>
+		<div id="zhongbu">
+			<div id="zbbt">
+				<div id="zbbtzi"><h1 class="textcolor" >更多内容如下👇</h1></div>
+			</div>
+			<div id="cs">
+				<div id="cs1">
+					<div id="cs11">
+						<a  target="_blank"><img src="../images/政府实践.jpg"  /></a>
+					</div>
+					<div id="cs12">
+						<h1>政府实践</h1>
+						<p align="left">  
+						  <span class="bullet">•</span>反腐败斗争：政府通过加大反腐败力度，查处了一批腐败案件，形成了强大的震慑效应。例如，近年来我国持续开展的反腐败斗争，取得了显著成效。<br>  
+						  <span class="bullet">•</span>制度建设：政府还加强了廉洁制度建设，通过完善法律法规、加强监督执纪等措施，为廉洁建设提供了有力的制度保障。<br>  
+						  <!--<span class="bullet">•</span>春秋战国时期的廉洁要求：各诸侯国将“不慈孝父母，不长弟于乡里，骄躁淫暴，不用上令者”纳入巡察之列。-->
+						  
+						</p>  
+					</div>
+				</div>
+				<div id="cs1">
+					<div id="cs21">
+						<h1>企业实践</h1>
+						<p align="left">
+							<span class="bullet">•</span>廉洁经营：一些企业积极践行廉洁经营的理念，通过建立健全内部监督机制、加强员工廉洁教育等措施，提高了企业的诚信度和竞争力。
+							<br/><span class="bullet">•</span>案例分享：可以分享一些企业在廉洁经营方面的成功案例和做法，如某企业通过建立廉洁文化长廊、开展廉洁知识竞赛等活动，增强了员工的廉洁意识。
+						</p>
+					</div>
+					<div id="cs22">
+						<a  target="_blank"><img src="../images/企业实践.jpg"/></a>
+					</div>
+				</div>
+				<div id="cs1">
+					<div id="cs31">
+						<img src="../images/个人实践.jpg"/>
+					</div>
+					<div id="cs32">
+						<h1>个人实践</h1>
+						<p align="left">
+							<span class="bullet">•</span>廉洁自律：个人通过自觉遵守法律法规和职业道德规范，做到廉洁自律、公正无私。同时，也要增强自我保护意识，防范各种腐败风险。、
+							<br/><span class="bullet">•</span>案例分享：可以分享一些个人在廉洁自律方面的先进事迹和典型案例，如某公职人员因拒绝贿赂而受到表彰等。这些案例能够激励更多的人参与到廉洁建设中来。</p>
+					</div>
+				</div>
+					<div id="xwlj"></div>
+				</div>
+			</div>
+		</div>
+		</div>
+		<div id="dibuw">
+		<div id="dibu">
+			
+			<div id="dibu1">
+				<div id="dibuzi">
+					<h3>认识我们</h3>
+					<a>廉洁故事</a><br />
+					<a>廉洁宣传</a><br />
+					<a>重大新闻</a>
+				</div>
+				<div id="dibuzi">
+					<h3>发现更多</h3>
+					<a>廉洁的发展史</a><br />
+					<a>廉洁的影响力</a><br />
+					<a>其他内容</a>
+				</div>
+				<div id="dibuzi">
+					<h3>让我们帮助您</h3>
+					<a>关于本网页</a><br />
+					<a>客服</a><br />
+					<a>隐私政策</a>
+				</div>
+			</div>
+			<div id="dibu2">
+				<div id="dibutu">
+					<img src="../images/cctv.jpg">
+				</div>
+				<div id="dibutu">
+					<img src="../images/新华网.jpg">
+				</div>
+				<div id="dibutu">
+					<img src="../images/人民日报.jpg"/>
+				</div>
+			</div>
+			
+		</div>
+		</div>
+	</body>
+</html>
